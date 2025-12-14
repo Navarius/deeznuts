@@ -1,0 +1,79 @@
+LESSON:1
+TYPE:MC
+QUESTION: Koji su principi agilnih metoda?
+A:Strogo odvojene faze, Jednostavnost
+B:Kompliciranje, Ljudi umjesto procesa
+C:Uključenost korisnika, Inkrementalne isporuke
+D:Jako detaljna dokumentacija, Prihvaćanje promjena
+ANSWER:C
+
+LESSON:1
+TYPE:TF
+QUESTION:Agilne metode se primjenjuju kod velikih softverskih sustava koji zahtijevaju detaljnu analizu.
+TRUE
+FALSE
+ANSWER:FALSE
+
+LESSON:2
+TYPE:MC
+QUESTION:Koji XP principi se NE koriste u agilnim metodama?
+A: Održiv tempo
+B: Refaktoriranje
+C: Programiranje u paru
+D: Korisničke priče
+ANSWER:A
+
+LESSON:2
+TYPE:TF
+QUESTION:Scrum se sastoji od tri faze: Inicijalna faza, niz sprintova i faza zatvaranja projekta.
+TRUE
+FALSE
+ANSWER:TRUE
+
+LESSON:3
+TYPE:MC
+QUESTION:Što su to korisnički zahtjevi?
+A: Zahtjevi koji su namijenjeni razvojnom timu.
+B: Dokument koji opisuje sve funkcije i ograničenja sustava.
+C: Zahtjevi koji se pišu za korisnika, tako da ih on razumije.
+D: Zahtjevi koji se mogu koristiti za potpisivanje ugovora.
+ANSWER:C
+
+LESSON:3
+TYPE:MC
+QUESTION:Tko nisu sve zainteresirane strane?
+A: Krajnji korisnici
+B: Menadžeri
+C: Razvojni tim
+D: Vlasnici sustava
+ANSWER:C
+
+LESSON:4
+TYPE:TF
+QUESTION:Vrste zahtjeva su funkcionalni zahtjevi, nefunkcionalni zahtjevi i zahtjevi domene.
+TRUE
+FALSE
+ANSWER:TRUE
+
+LESSON:4
+TYPE:TF
+QUESTION:Pouzdanost sustava se može mjeriti prosječnim vremenom rada sustava bez greške.
+TRUE
+FALSE
+ANSWER:TRUE
+
+LESSON:5
+TYPE:TF
+QUESTION:Osobe služe kako bi testirale sustav.
+TRUE
+FALSE
+ANSWER:FALSE
+
+LESSON:5
+TYPE:MC
+QUESTION:Koji od navedenih elemenata nije element scenarija?
+A: Naziv scenarija
+B: Povezanost s poslom
+C: Uključene osobe
+D: Opis problema koji sustav trenutno ne može riješiti.
+ANSWER:B
